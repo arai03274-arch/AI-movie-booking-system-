@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payment</title>
+
+<link rel="stylesheet" href="payment.css">
+</head>
+
+<body>
+
+<!-- 🔙 HEADER -->
+<div class="header">
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+    <h1>💳 Payment</h1>
+</div>
+
+<!-- 🔥 MAIN SECTION -->
+<div class="container">
+
+    <!-- LEFT: DETAILS -->
+    <div class="details">
+        <p>🎬 Movie: <span id="movie"></span></p>
+        <p>🏬 Mall: <span id="mall"></span></p>
+        <p>⏰ Time: <span id="time"></span></p>
+        <p>💺 Seats: <span id="seats"></span></p>
+        <p class="price">💰 ₹<span id="price"></span></p>
+    </div>
+
+    <!-- RIGHT: PAYMENT -->
+    <div class="payment">
+        <h2>Select Payment</h2>
+
+        <!-- 🔥 UPI INPUT -->
+        <input type="text" id="upi" placeholder="Enter UPI ID (example@upi)">
+
+        <button onclick="payUPI()">Pay via UPI</button>
+        <button onclick="payCard()">Pay via Card</button>
+
+        <div id="loader" class="hidden"></div>
+    </div>
+
+</div>
+
+<!-- 🎟 TICKET POPUP (IMPORTANT: BODY END ME) -->
+<div id="ticketPopup" class="ticket-popup hidden">
+    <div class="ticket-box">
+
+        <h2>🎟 Your Ticket</h2>
+
+        <p id="ticketDetails"></p>
+
+        <div id="qrcode"></div>
+
+        <button onclick="closeTicket()">Close</button>
+
+        <!-- ✅ DONE BUTTON -->
+        <button onclick="finishBooking()" class="done-btn">Done ✅</button>
+
+    </div>
+</div>
+
+<!-- 🤖 ARON AI CHATBOT -->
+<div class="chatbot">
+    <div class="chat-header" onclick="toggleChat()">🤖 Aron</div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="messages" id="messages"></div>
+
+        <input type="text" id="userInput" placeholder="Ask something...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<!-- QR LIBRARY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<!-- JS -->
+<script src="payment.js"></script>
+
+</body>
+</html>

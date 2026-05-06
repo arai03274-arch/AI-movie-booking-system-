@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Show</title>
+
+<link rel="stylesheet" href="mall.css">
+</head>
+
+<body>
+
+<h1>🏬 Select Mall & Show</h1>
+
+<div class="container">
+
+    <!-- Mall 1 -->
+    <div class="mall">
+        <h2>DLF Mall of India</h2>
+        <div class="shows">
+            <button onclick="selectShow('DLF', '10:00 AM')">10:00 AM</button>
+            <button onclick="selectShow('DLF', '1:00 PM')">1:00 PM</button>
+            <button onclick="selectShow('DLF', '4:00 PM')">4:00 PM</button>
+        </div>
+    </div>
+
+    <!-- Mall 2 -->
+    <div class="mall">
+        <h2>Ambience Mall</h2>
+        <div class="shows">
+            <button onclick="selectShow('Ambience', '11:00 AM')">11:00 AM</button>
+            <button onclick="selectShow('Ambience', '2:00 PM')">2:00 PM</button>
+            <button onclick="selectShow('Ambience', '6:00 PM')">6:00 PM</button>
+        </div>
+    </div>
+
+    <!-- Mall 3 -->
+    <div class="mall">
+        <h2>Select City Walk</h2>
+        <div class="shows">
+            <button onclick="selectShow('CityWalk', '9:30 AM')">9:30 AM</button>
+            <button onclick="selectShow('CityWalk', '3:00 PM')">3:00 PM</button>
+            <button onclick="selectShow('CityWalk', '7:30 PM')">7:30 PM</button>
+        </div>
+    </div>
+
+    <!-- Mall 4 -->
+    <div class="mall">
+        <h2>Pacific Mall</h2>
+        <div class="shows">
+            <button onclick="selectShow('Pacific', '12:00 PM')">12:00 PM</button>
+            <button onclick="selectShow('Pacific', '4:30 PM')">4:30 PM</button>
+            <button onclick="selectShow('Pacific', '9:00 PM')">9:00 PM</button>
+        </div>
+    </div>
+
+    <!-- Mall 5 -->
+    <div class="mall">
+        <h2>Vegas Mall</h2>
+        <div class="shows">
+            <button onclick="selectShow('Vegas', '10:30 AM')">10:30 AM</button>
+            <button onclick="selectShow('Vegas', '5:00 PM')">5:00 PM</button>
+            <button onclick="selectShow('Vegas', '8:30 PM')">8:30 PM</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- 🔥 POPUP (IMPORTANT: container ke bahar hi rakha hai ✔) -->
+<div id="ticketPopup" class="popup hidden">
+    <div class="popup-box">
+        <h2>🎟 Enter Tickets</h2>
+
+        <input 
+            type="number" 
+            id="ticketInput" 
+            placeholder="Enter number of tickets"
+            min="1"
+            max="10"
+        >
+
+        <div class="btns">
+            <button onclick="confirmTickets()">Confirm</button>
+            <button onclick="closePopup()" class="cancel">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<script src="mall.js"></script>
+
+</body>
+</html>

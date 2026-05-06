@@ -1,0 +1,145 @@
+/* 🔥 GLOBAL */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    text-align: center;
+
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+/* Title */
+h1 {
+    margin-top: 20px;
+    font-size: 32px;
+    text-shadow: 0 0 10px #00e5ff;
+}
+
+/* GRID */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+/* 🎬 MALL CARD */
+.mall {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.4s;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.mall:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 25px #00e5ff;
+}
+
+/* Mall name */
+.mall h2 {
+    margin-bottom: 15px;
+}
+
+/* 🎟 BUTTONS */
+.shows button {
+    margin: 8px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+
+    background: linear-gradient(45deg,#ff1744,#ff9100);
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT 🔥 */
+.shows button:hover {
+    transform: scale(1.15);
+    background: linear-gradient(45deg,#00e5ff,#00c853);
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+/* 🔥 POPUP FULL SCREEN FIX */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+
+    background: rgba(0,0,0,0.85);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+}
+
+.hidden {
+    display: none;
+}
+
+/* POPUP BOX */
+.popup-box {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 0 25px rgba(0,229,255,0.6);
+    animation: popupFade 0.4s ease;
+}
+
+/* ANIMATION */
+@keyframes popupFade {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* INPUT */
+.popup-box input {
+    padding: 10px;
+    width: 220px;
+    margin: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    text-align: center;
+}
+
+/* BUTTONS */
+.btns button {
+    margin: 5px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* CONFIRM */
+.btns button:first-child {
+    background: linear-gradient(45deg,#00e5ff,#00c853);
+}
+
+/* CANCEL */
+.cancel {
+    background: linear-gradient(45deg,#ff1744,#ff5252);
+}
+
+/* BUTTON HOVER */
+.btns button:hover {
+    transform: scale(1.1);
+}

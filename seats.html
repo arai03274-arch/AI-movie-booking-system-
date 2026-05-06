@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Select Seats</title>
+<link rel="stylesheet" href="seats.css">
+</head>
+
+<body>
+
+<h1>🎟 Select Your Seats</h1>
+
+<div class="main">
+
+    <!-- LEFT -->
+    <div class="hall">
+
+        <div class="screen">🎬 SCREEN</div>
+
+        <div class="seats" id="seatContainer"></div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="panel">
+        <h2>🤖 AI Seat Suggestion</h2>
+        <button onclick="suggestSeats()">Suggest Best Seats</button>
+
+        <h3>Total Price: ₹<span id="price">0</span></h3>
+
+        <button onclick="proceed()">Proceed to Payment</button>
+    </div>
+
+</div>
+
+<script src="seats.js"></script>
+
+</body>
+</html>

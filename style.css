@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(10px);
+}
+
+#search {
+    padding: 10px;
+    width: 250px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+/* Movies Grid */
+.movies {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Movie Card */
+.movie {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.4s;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.movie:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+/* Title */
+.movie h3 {
+    color: #00e5ff;
+}
+
+/* Buttons */
+.movie button {
+    margin: 8px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.book-btn {
+    background: linear-gradient(45deg, #00c853, #64dd17);
+    color: white;
+}
+
+.fav-btn {
+    background: linear-gradient(45deg, #ff1744, #ff5252);
+    color: white;
+}
+
+/* Light Mode */
+.light-mode {
+    background: white;
+    color: black;
+}

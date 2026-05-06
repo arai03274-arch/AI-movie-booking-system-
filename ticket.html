@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>🎟 Ticket</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color: white;
+    text-align: center;
+}
+
+.ticket-box {
+    margin-top: 80px;
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    display: inline-block;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 25px #00e5ff;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="ticket-box">
+    <h1>🎟 Your Ticket</h1>
+
+    <p>🎬 Movie: <span id="movie"></span></p>
+    <p>🏬 Mall: <span id="mall"></span></p>
+    <p>⏰ Time: <span id="time"></span></p>
+    <p>💺 Seats: <span id="seats"></span></p>
+    <p>💰 Price: ₹<span id="price"></span></p>
+
+    <div id="qrcode"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="ticket.js"></script>
+
+</body>
+</html>
